@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bookings - GOanywhere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+  <header>
+    <div id="menu-bar" class="fas fa-bars" role="button" tabindex="0" aria-label="Toggle navigation menu"></div>
+
+    <a href="index.html" class="logo"><span>GO</span>anywhere</a>
+
+    <nav class="navbar">
+      <a href="index.html#home">home</a>
+      <a href="index.html#book">book</a>
+      <a href="index.html#packages">packages</a>
+      <a href="index.html#services">services</a>
+      <a href="index.html#gallery">gallery</a>
+      <a href="index.html#contact">contact</a>
+      <a href="bookings.html" id="myBookingsLink" style="display:none;">My Bookings</a>
+    </nav>
+
+    <div class="icons">
+      <a href="index.html" id="login-btn" aria-label="Go to home to log in"><i class="fas fa-user"></i></a>
+      <i class="fas fa-sign-out-alt" id="logout-icon" role="button" tabindex="0" aria-label="Log out" style="display:none;"></i>
+    </div>
+  </header>
+
+  <section class="bookings-page">
+    <h1 class="heading">
+      <span>y</span>
+      <span>o</span>
+      <span>u</span>
+      <span>r</span>
+      <span class="space"></span>
+      <span>b</span>
+      <span>o</span>
+      <span>o</span>
+      <span>k</span>
+      <span>i</span>
+      <span>n</span>
+      <span>g</span>
+      <span>s</span>
+    </h1>
+
+    <div id="bookingList"></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
