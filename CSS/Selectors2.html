@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More on CSS Selectors</title>
+    <style>
+        .box:first-child {
+            background-color: rgb(198, 100, 100);
+        }
+
+        .box::first-line {
+            color: blue;
+            font-size: 23px;
+        }
+
+        .box::first-letter {
+            color: rgb(0, 230, 230);
+            font-size: 23px;
+        }
+
+        .boxes * {
+            color: blueviolet;
+            border: 2px solid green;
+        }
+
+        /* Attribute selector */
+        /* p,a,.box, [data-color="primary"]{ */
+        [data-color="primary"] {
+            margin-top: 45px;
+            padding-top: 45px;
+        }
+
+        .box:nth-child(even){
+            background-color: violet;
+        }
+
+        .box:nth-last-child(1){
+            background-color: maroon;
+        }
+
+        /* Pseudo Elements */
+        .boxes::before {
+            content: "Who are you? This is 'before' element";
+            color: rgb(98, 196, 0);
+        }
+
+        .boxes::after {
+            content: "Sigma course is very good for the developers";
+            color: red;
+        }
+
+        /* Selector for selected elements */
+        ::selection {
+            background-color: black;
+            color: aqua;
+        }
+
+        input::placeholder {
+            color: rgb(69, 69, 103);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="boxes">
+
+        <div data-color="primary" class="box">Hey I am a box Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+            Voluptas adipisci
+            sequi animi assumenda rerum iusto, debitis molestiae aspernatur, pariatur reiciendis quos quasi ut, officia
+            illo mollitia velit harum nostrum asperiores! At, deserunt? Ut rem iste, facere, eveniet, animi accusantium
+            repellendus ipsum in modi dolorem similique nostrum ipsam? Tenetur blanditiis officiis possimus, nostrum rem
+            consequuntur temporibus aspernatur voluptatibus et animi aut facilis, voluptates delectus. Enim, magni
+            doloribus deserunt animi iusto aperiam voluptates accusamus vero pariatur, nemo, non sapiente incidunt
+            debitis rerum? Quam voluptates dicta magni ipsum fugiat corporis eligendi explicabo dolorum rerum voluptas!
+            Veritatis, quos! Nam a commodi est molestias, illo optio dolore eligendi recusandae atque quo nulla
+            deleniti, ullam voluptatum? Eius in omnis sapiente beatae optio reprehenderit corporis excepturi, dolorem
+            expedita quo. Dolorum fugiat voluptatibus dolore natus laudantium. Omnis natus laborum modi, voluptatum quod
+            velit, dolor blanditiis perspiciatis quis quia commodi assumenda ad animi dolorum aspernatur ipsum
+            exercitationem, expedita vero. Tempore commodi praesentium mollitia sunt accusantium alias quasi, obcaecati
+            illo repellat. Veritatis, reiciendis? Sit tenetur dolorum minima ipsa et magnam repudiandae ipsam quaerat
+            autem, earum atque maxime! Suscipit soluta, at ipsam fuga voluptas maxime molestiae quisquam accusantium
+            repudiandae adipisci inventore minima eligendi error hic? Blanditiis, nihil. Enim eligendi consectetur
+            minima.</div>
+        <div class="box">Hey I am a box</div>
+        <div class="box">Hey I am a box</div>
+        <input type="text" placeholder="Type your name here">
+    </div>
+</body>
+
+</html>

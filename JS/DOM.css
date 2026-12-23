@@ -1,0 +1,22 @@
+div {
+    font-size: 30px;
+    background: #1cd2df;
+
+}
+
+button {
+    background-color: blueviolet;
+    color: white;
+}
+
+
+/* It gives style on both h1 */
+/* h1{               */
+#myId {
+    background-color: yellowgreen;
+    color: rgb(218, 23, 23);
+}
+
+.myClass{
+    color: white;
+}

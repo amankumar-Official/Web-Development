@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variables</title>
+    <style>
+        :root{
+            --color:rgb(201, 95, 243);
+            --seccolor:rgb(167, 224, 231);
+            --defpad:23px;
+            --defop:0.4;
+        }
+        * {
+            margin: 0;
+            padding: 0; 
+        }
+ 
+        div:first-child {
+            background-color:var(--color);
+        }
+
+        ul {
+            display: flex;
+        }
+
+        ul li {
+            opacity:var(--defop);
+            list-style: none;
+            padding: var(--defpad);
+            border:3px solid var(--seccolor);
+        }
+        ul li:first-child{
+            --color:rgb(165, 97, 7);
+            background-color: var(--color,blue);
+        }
+
+        .container {
+            background-color:var(--seccolor); 
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        Lorem ipsum dolor sit amet consectet ur adipisicing elit. Facilis ullam provident voluptatum illum molestias
+        veniam ipsam quae nihil voluptatibus neque quam reprehenderit eius magni, a quas esse consequatur repellat
+        accusantium reiciendis. Nisi consequuntur excepturi obcaecati voluptatum consectetur nulla, in, illo aperiam
+        doloremque blanditiis natus ea cumque, quos placeat hic eius.
+    </div>
+</body>
+
+</html>

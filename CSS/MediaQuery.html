@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Media Query</title>
+    <style>
+        body {
+            background-color: yellowgreen;
+        }
+
+        @media screen and (orientation: portrait) {
+            body {
+                border: 3px solid whitesmoke;
+            }
+        }
+
+        @media only screen and (max-width: 345px) {
+            body {
+                background-color: red;
+            }
+
+            .boxes {
+                flex-direction: column;
+            }
+        }
+
+
+        .boxes {
+            display: flex;
+        }
+
+        .box {
+            width: 244px;
+            height: 244px;
+            background-color: steelblue;
+            margin: 3px;
+            padding: 3px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        Hey I am a enthusiastic person
+    </div>
+    <div class="boxes">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+</body>
+
+</html>

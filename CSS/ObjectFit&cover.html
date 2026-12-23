@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Object-Fit and Object-Cover</title>
+    <style>
+        .container {
+            width: 420px;
+            height: 420px;
+            border: 2px solid black;
+            background-color: rgb(187, 255, 232);
+
+            background-image: url("https://media.istockphoto.com/id/843942930/photo/fantasy-christmas-background.jpg?s=170667a&w=0&k=20&c=wazc4tx7gWDgG0aGCcfm1TWKtr4PkWwKH-d-qZB1Y48=");
+
+            /* background-image: url("https://pngimg.com/uploads/apple_logo/small/apple_logo_PNG19687.png"); */
+            /* background-repeat: no-repeat; */
+            /* background-repeat: repeat-y; */
+            /* background-clip:padding-box; */
+            /* background-position: center center; */
+        }
+
+        img {
+            width: 420px;
+            height: 420px;
+            /* object-fit: cover;  */
+            /* object-fit: fill; */
+
+            /* object-fit: contain; */
+            object-position:right top;
+            object-position: bottom right;
+            /* object-position: 10px 20px; */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- <img src="https://images.pexels.com/photos/31696524/pexels-photo-31696524/free-photo-of-pink-notre-dame-cathedral-in-ho-chi-minh-city.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt=""> -->
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    height: 80px;
+    padding: 10px;
+    justify-content: space-around;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.items ul {
+    display: flex;
+    gap: 30px;
+}
+
+.items ul li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.items ul li a {
+    text-decoration: none;
+    cursor: pointer;
+    color: inherit;
+}
+
+
+
+.first {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 60px;
+    font-family: sans-serif;
+}
+
+.first span {
+    font-size: 42px;
+}
+
+section span img {
+    width: 100px;
+    margin: 0 20px;
+}
+
+.first p {
+    text-align: center;
+    width: 60vw;
+    font-size: 22px;
+}
+
+.btn {
+    font-weight: bold;
+    border-radius: 8px;
+    background-color: #00b6d1;
+    color: white;
+    border: none;
+    padding: 14px 16px;
+    margin: 12px 0;
+}
+
+.btn a {
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+
+
+
+.second {
+    max-width: 66vw;
+    margin: auto;
+    /* display: flex;
+    align-items: center;
+    flex-direction: column; */
+}
+
+.flex {
+    display: flex;
+}
+
+.small {
+    font-size: 12px;
+}
+
+.green1 {
+    font-weight: 600;
+    font-size: 12px;
+    border-radius: 6px;
+    background-color: #5cb85c;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    margin: 19px 55px;
+
+}
+
+.green1 a {
+    text-decoration: none;
+    color: white;
+}
+
+.item {
+    padding: 16px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    text-align: center;
+}
+
+.item-lang h3 {
+    text-align: center;
+    font-weight: 600px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+    margin-top: 24px;
+}
+
+.download :nth-child(2) {
+    font-size: 27px;
+}
+
+.download img {
+    padding: 0 17px;
+}
+
+.download {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+@media screen and (max-width:945px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+}

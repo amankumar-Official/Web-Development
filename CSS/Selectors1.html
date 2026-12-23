@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+
+    <style>
+        /* Element selector */
+        div {
+            background-color: red;
+            color: yellowgreen;
+        }
+
+        /* Class selector */
+        /* .red {
+            background-color: red;
+        } */
+
+        /* Id selector */
+        /* #green {
+            background-color: green;
+        } */
+
+        /* Child selector */
+        div>p {
+            background-color: brown;
+            color: blue;
+        }
+
+        /* Decendent selector */
+        div p {
+            color: blue;
+            background-color: brown;
+        }
+
+        /* Universal selector */
+        /* * {
+            margin: 0;
+            padding: 0;
+        } */
+
+        /* Pseudo selector */
+        /* a:visited {
+            color: pink;
+        } */
+
+        /* a:link {
+            color: brown;
+        } */
+
+        /* a:active {
+            background-color: black;
+        } */
+
+        /* a:hover {
+            background-color: blueviolet;
+        } */
+
+        /* p:first-child {
+            background-color: aquamarine;
+        } */
+    </style>
+</head>
+
+<body>
+    <div class="red">
+        I am a student
+        <p>I am a para inside div</p>
+    </div>
+    <div id="green">
+        I am another student
+    </div>
+    <a href="https://www.google.com">Go to Google</a>
+    <a href="https://www.india.com">Go to India</a>
+</body>
+
+</html>

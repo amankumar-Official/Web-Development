@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Filters</title>
+    <style>
+        /* img {
+            filter: blur(0.5px);
+        } */
+
+        .img1 {
+            /* filter: brightness(150%); */
+            filter: brightness(150%) contrast(0.5);
+        }
+
+        .img-2 {
+            /* filter: grayscale(35%); */
+            filter: sepia(100%);
+        }
+        
+        .img-3 {
+        /* filter: invert(.2); */
+        filter: opacity(0.5);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img class="img1" src="https://newsmeter.in/wp-content/uploads/2020/09/Rashmika-Mandanna.jpg " alt="">
+        <img class="img-2" src="https://i.pinimg.com/236x/c3/04/83/c30483ac57e9a63616a350e6b34b0034.jpg" alt="">
+        <img class="img-3"
+            src="https://www.livemint.com/lm-img/img/2025/04/05/600x338/PTI02-13-2025-000064A-0_1743848640896_1743848674842.jpg"
+            alt="">
+    </div>
+</body>
+
+</html>

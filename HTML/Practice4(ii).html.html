@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div>
+        <form action="form.php">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="visitor_name" placeholder="John Doe" pattern=[A-Z\sa-z]{3,20} required>
+            <br>
+
+            <label for="email">Enter email</label>
+            <input type="email" id="email" name="visitor_email" placeholder="John1234@gmail.com" required><br>
+
+            <label for="phone">Your Phone</label>
+            <input type="tel" id="phone" name="visitor_phone" placeholder="9874356835" max="10" required>
+            <hr>
+            <label for="adult">Adults</label>
+            <input type="number" id="adult" name="total_adults" placeholder="2" min="1" max="5" required><br>
+
+            <label for="child">Children</label>
+            <input type="number" id="child" name="total_children" placeholder="2" min="1" max="3" required><br>
+
+            <label for="check-in-date">Check-in-Date</label>
+            <input type="date" id="check-in-date" name="checkin"><br>
+
+            <label for="check-out-date">Check-out-Date</label>
+            <input type="date" name="checkout" id="check-out-date"><br>
+
+            <label for="room-selection">Room Preferance</label>
+            <select id="room-selection" name="room_preference" required>
+                <option value="select">Select a room</option>
+                <option value="Single seater">Single seater</option>
+                <option value="Double seater">Double seater</option>
+                <option value="Large room">Large room</option>
+                <option value="AC room">AC Room</option>
+                <option value="Non-AC room">Non-AC Room</option>
+            </select>
+            <hr>
+            <textarea name="visitor_message" id="message" placeholder="Tell us anythimg that might be important"
+                required></textarea><br>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+
+</html>

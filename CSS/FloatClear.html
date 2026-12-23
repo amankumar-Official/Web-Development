@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Float and Clear</title>
+    <style>
+        img {
+            float: left;
+        }
+
+        .cards {
+            border: 3px solid black;
+            display: flow-root;
+        }
+
+        .card {
+            border: 2px solid red;
+        }
+
+        .card:nth-child(3) {
+            background-color: aquamarine;
+            /* clear: right; */
+            clear: both;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cards">
+        <img src="https://img.freepik.com/premium-photo/morskie-oko-tatry_1045114-186.jpg?semt=ais_hybrid&w=740"
+            width="230px">
+        <div class="card">
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nemo aliquid corrupti doloribus assumenda.
+                Natus doloremque obcaecati consequuntur ex ipsa odio eaque perspiciatis ad in, rem quisquam, dolor
+                commodi ratione voluptatem amet debitis. Eveniet, sit eligendi.</p>
+        </div>
+        <div class="card">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore facere nobis, quisquam
+            provident praesentium fuga non porro. Numquam tempora aut pariatur odit quibusdam dolorum consequuntur
+            excepturi cumque natus quo explicabo, debitis veniam obcaecati cupiditate doloremque dicta adipisci
+            provident tempore dolores corrupti reiciendis. Incidunt nemo molestias voluptates nihil distinctio est
+            aliquid voluptatem totam nesciunt facilis praesentium necessitatibus, culpa blanditiis iure sint id facere
+            rerum voluptas expedita temporibus consectetur. Tempore ducimus ullam nam dolorem ipsa eum, possimus, modi
+            ex in rerum architecto vitae consequuntur veritatis perspiciatis aperiam velit doloremque quae tenetur ipsum
+            beatae? Cumque, libero perferendis. Repudiandae in veritatis perferendis atque! Doloremque sunt veritatis
+            unde doloribus odio earum quasi facere vel atque. Eius sit provident delectus unde earum quisquam dolore id
+            ipsum vel ab? Quos ut quibusdam suscipit similique voluptate, quo deleniti, natus cum perspiciatis, at
+            commodi est ea? Accusantium nulla error iure qui excepturi, modi odio tempora et libero quo autem illum
+            beatae nihil! Ad, itaque dolorem sit asperiores unde inventore? Veritatis eum animi, quis dolores eligendi
+            expedita ducimus dolore hic, dolor modi molestiae doloremque quos suscipit officiis sunt aliquid doloribus
+            cum nulla labore rem vero blanditiis quisquam esse culpa! Minima itaque saepe, at ratione quasi est numquam
+            nobis enim ipsa.</div>
+        <div class="card">Card 3</div>
+    </div>
+</body>
+
+</html>

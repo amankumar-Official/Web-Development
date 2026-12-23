@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox</title>
+    <style>
+        .container {
+            border: 3px solid red;
+            height: 70vh;
+
+            display: flex;
+            /* justify-content: center; */
+            align-items: center;
+            /* flex-direction: row; */
+            /* flex-wrap: wrap; */
+            align-content: flex-start;
+            /* flex-flow: row wrap; */
+
+            /* gap: 30px; */
+            /* row-gap: 30px;
+            column-gap: 10px; */
+            gap: 40px 10px;
+        }
+
+        .item {
+            height: 80px;
+            width: 80px;
+            border: 3px solid black;
+            margin: 3px;
+            background-color: rgb(123, 219, 123);
+
+            /* flex-grow: 1; */
+            /* flex-shrink: 1; */
+        }
+
+        /* .item1 {
+            flex-grow: 2;
+            flex-shrink: 2;
+        } */
+    </style>
+</head>
+
+<body>
+    <main>
+        <div class="container">
+            <div class="item item1">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+            <div class="item">4</div>
+            <div class="item">5</div>
+            <div class="item">6 </div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+        </div>
+    </main>
+</body>
+
+</html>

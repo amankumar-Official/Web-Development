@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Property</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            border: 5px solid blue;
+            display: inline-block;
+            padding: 25px;
+            margin: 10px;
+        }
+
+        .box1 {
+            border: 5px solid red;
+            display: none;
+            display: block;
+            display: inline;
+            /* display: inline-flex; */
+            /* visibility: hidden; */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box box1">
+        I am a box
+    </div>
+    <div class="box">Also a nice boy</div>
+    <span>I am a good</span>
+    <span>I am a student</span>
+
+</body>
+
+</html>

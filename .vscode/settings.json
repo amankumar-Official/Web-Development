@@ -1,0 +1,6 @@
+{
+    "livePreview.hostIP": "127.0.0.1",
+    "liveshare.alwaysFollowHost": true,
+    "workbench.editor.enablePreviewFromQuickOpen": false,
+    "workbench.editor.enablePreview": true
+}
